@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "QA Template 22",
+    "slug": "qa-tpl-22",
+    "area": "qa-e2e"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "qa-tpl-22-dev",
+    "staging": "qa-tpl-22-stg",
+    "prod": "qa-tpl-22"
   },
   "style": {
     "theme": "databricks",
